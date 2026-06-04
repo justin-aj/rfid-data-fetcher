@@ -1,0 +1,29 @@
+{
+  "language": "Rust",
+  "dataset": "rfid_tags_detection",
+  "n_train": 23518,
+  "n_test": 5880,
+  "n_features": 183,
+  "results": [
+    {
+      "model": "Decision Tree",
+      "load_ms": 89.409167,
+      "train_ms": 2971.108833,
+      "infer_batch_ms": 0.611459,
+      "infer_single_us": 0.023757209,
+      "accuracy": 98.843537414966,
+      "native_accuracy": 95.81632653061224,
+      "native_label": "linfa"
+    },
+    {
+      "model": "Random Forest",
+      "load_ms": 89.409167,
+      "train_ms": null,
+      "infer_batch_ms": 47.80525,
+      "infer_single_us": 7.618420875,
+      "accuracy": 99.31972789115646,
+      "native_accuracy": null,
+      "native_label": null
+    }
+  ]
+}

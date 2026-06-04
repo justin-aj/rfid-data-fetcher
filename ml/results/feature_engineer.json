@@ -1,0 +1,60 @@
+{
+  "pipeline": "feature_engineering",
+  "language": "Python",
+  "datasets": [
+    {
+      "dataset": "rfid_reading_dataset",
+      "task": "movement type (5-class)",
+      "n_raw_reads": 53067,
+      "n_sessions": 90,
+      "n_features": 11,
+      "n_train": 824,
+      "n_test": 206,
+      "load_ms": 52.40570893511176,
+      "feature_eng_ms": 43.187250033952296,
+      "results": [
+        {
+          "model": "Decision Tree",
+          "train_ms": 2.6579999830573797,
+          "infer_batch_ms": 0.06470794323831797,
+          "infer_single_us": 22.17297910246998,
+          "accuracy": 84.9514563106796
+        },
+        {
+          "model": "Random Forest",
+          "train_ms": 67.69237504340708,
+          "infer_batch_ms": 2.3556669475510716,
+          "infer_single_us": 1415.3297080192715,
+          "accuracy": 88.3495145631068
+        }
+      ]
+    },
+    {
+      "dataset": "rfid_customer_behavior",
+      "task": "shopping behavior (binary)",
+      "n_raw_reads": 19252,
+      "n_sessions": 84,
+      "n_features": 11,
+      "n_train": 93,
+      "n_test": 24,
+      "load_ms": 47.91033291257918,
+      "feature_eng_ms": 13.506499934010208,
+      "results": [
+        {
+          "model": "Decision Tree",
+          "train_ms": 0.27316692285239697,
+          "infer_batch_ms": 0.03766699228435755,
+          "infer_single_us": 25.391220906749368,
+          "accuracy": 100.0
+        },
+        {
+          "model": "Random Forest",
+          "train_ms": 27.10312500130385,
+          "infer_batch_ms": 1.4627500204369426,
+          "infer_single_us": 1429.1011251043528,
+          "accuracy": 91.66666666666666
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "language": "Go",
+  "dataset": "rfid_tags_detection",
+  "n_train": 23518,
+  "n_test": 5880,
+  "n_features": 183,
+  "results": [
+    {
+      "model": "Decision Tree",
+      "load_ms": 182.165,
+      "train_ms": 12499.007,
+      "infer_batch_ms": 0.242,
+      "infer_single_us": 0.029387,
+      "accuracy": 98.843537414966,
+      "native_accuracy": 98.91156462585035,
+      "native_label": "golearn"
+    },
+    {
+      "model": "Random Forest",
+      "load_ms": 182.165,
+      "train_ms": null,
+      "infer_batch_ms": 43.895,
+      "infer_single_us": 6.70018,
+      "accuracy": 99.31972789115646,
+      "native_accuracy": null,
+      "native_label": null
+    }
+  ]
+}

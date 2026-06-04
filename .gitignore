@@ -1,0 +1,18 @@
+# Rust
+target/
+
+# Python
+ml/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Go build artifacts
+ml/go/rfid-go-benchmark
+
+# Generated benchmark side-effects (re-created by benchmark.py)
+ml/train_preprocessed.csv
+ml/test_preprocessed.csv
+
+# macOS
+.DS_Store

@@ -1,0 +1,29 @@
+{
+  "language": "Python",
+  "dataset": "rfid_tags_detection",
+  "n_train": 23518,
+  "n_test": 5880,
+  "n_features": 183,
+  "results": [
+    {
+      "model": "Decision Tree",
+      "load_ms": 125.87945791892707,
+      "train_ms": 358.699708012864,
+      "infer_batch_ms": 1.07383297290653,
+      "infer_single_us": 22.96317499713041,
+      "accuracy": 98.843537414966,
+      "native_accuracy": null,
+      "native_label": null
+    },
+    {
+      "model": "Random Forest",
+      "load_ms": 125.87945791892707,
+      "train_ms": 1749.2260419530794,
+      "infer_batch_ms": 32.08825003821403,
+      "infer_single_us": 1434.6411664737388,
+      "accuracy": 99.31972789115646,
+      "native_accuracy": null,
+      "native_label": null
+    }
+  ]
+}
